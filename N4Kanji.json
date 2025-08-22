@@ -1,0 +1,814 @@
+[
+  {
+    "id": 1,
+    "kanji": "悪",
+    "reading": "わる(い)/アク",
+    "meaning": "bad, evil",
+    "example": "悪い (わるい) - bad"
+  },
+  {
+    "id": 2,
+    "kanji": "以",
+    "reading": "もっ(て)/イ",
+    "meaning": "by means of, with",
+    "example": "以上 (いじょう) - more than/above"
+  },
+  {
+    "id": 3,
+    "kanji": "意",
+    "reading": "イ",
+    "meaning": "mind, intention",
+    "example": "意味 (いみ) - meaning"
+  },
+  {
+    "id": 4,
+    "kanji": "暗",
+    "reading": "くら(い)/アン",
+    "meaning": "dark, gloomy",
+    "example": "暗い (くらい) - dark"
+  },
+  {
+    "id": 5,
+    "kanji": "医",
+    "reading": "イ",
+    "meaning": "doctor, medicine",
+    "example": "医者 (いしゃ) - doctor"
+  },
+  {
+    "id": 6,
+    "kanji": "育",
+    "reading": "そだ(つ)/イク",
+    "meaning": "to raise, bring up",
+    "example": "教育 (きょういく) - education"
+  },
+  {
+    "id": 7,
+    "kanji": "運",
+    "reading": "はこ(ぶ)/ウン",
+    "meaning": "carry, luck",
+    "example": "運動 (うんどう) - exercise/movement"
+  },
+  {
+    "id": 8,
+    "kanji": "員",
+    "reading": "イン",
+    "meaning": "member",
+    "example": "店員 (てんいん) - staff, clerk"
+  },
+  {
+    "id": 9,
+    "kanji": "映",
+    "reading": "うつ(る)/エイ",
+    "meaning": "to reflect",
+    "example": "映画 (えいが) - movie"
+  },
+  {
+    "id": 10,
+    "kanji": "院",
+    "reading": "イン",
+    "meaning": "institution",
+    "example": "病院 (びょういん) - hospital"
+  },
+  {
+    "id": 11,
+    "kanji": "英",
+    "reading": "エイ",
+    "meaning": "England; excellent",
+    "example": "英語 (えいご) - English (language)"
+  },
+  {
+    "id": 12,
+    "kanji": "温",
+    "reading": "あたた(かい)/オン",
+    "meaning": "warm",
+    "example": "温泉 (おんせん) - hot spring"
+  },
+  {
+    "id": 13,
+    "kanji": "家",
+    "reading": "いえ/や/カ",
+    "meaning": "house, family",
+    "example": "家族 (かぞく) - family"
+  },
+  {
+    "id": 14,
+    "kanji": "屋",
+    "reading": "や/オク",
+    "meaning": "roof, shop, house",
+    "example": "屋根 (やね) - roof"
+  },
+  {
+    "id": 15,
+    "kanji": "歌",
+    "reading": "うた/カ",
+    "meaning": "song, to sing",
+    "example": "歌 (うた) - song"
+  },
+  {
+    "id": 16,
+    "kanji": "画",
+    "reading": "ガ/カク",
+    "meaning": "picture, drawing",
+    "example": "映画 (えいが) - movie"
+  },
+  {
+    "id": 17,
+    "kanji": "界",
+    "reading": "カイ",
+    "meaning": "world, boundary",
+    "example": "世界 (せかい) - world"
+  },
+  {
+    "id": 18,
+    "kanji": "回",
+    "reading": "まわ(る)/カイ",
+    "meaning": "to turn; times",
+    "example": "回る (まわる) - to turn/go round"
+  },
+  {
+    "id": 19,
+    "kanji": "開",
+    "reading": "あ(く)/カイ",
+    "meaning": "to open",
+    "example": "開く (あく) - to open"
+  },
+  {
+    "id": 20,
+    "kanji": "海",
+    "reading": "うみ/カイ",
+    "meaning": "sea, ocean",
+    "example": "海 (うみ) - sea"
+  },
+  {
+    "id": 21,
+    "kanji": "階",
+    "reading": "カイ",
+    "meaning": "floor, stairs",
+    "example": "階段 (かいだん) - stairs"
+  },
+  {
+    "id": 22,
+    "kanji": "寒",
+    "reading": "さむ(い)/カン",
+    "meaning": "cold",
+    "example": "寒い (さむい) - cold"
+  },
+  {
+    "id": 23,
+    "kanji": "館",
+    "reading": "カン",
+    "meaning": "building, mansion",
+    "example": "図書館 (としょかん) - library"
+  },
+  {
+    "id": 24,
+    "kanji": "感",
+    "reading": "カン",
+    "meaning": "feeling, emotion",
+    "example": "感謝 (かんしゃ) - thanks, gratitude"
+  },
+  {
+    "id": 25,
+    "kanji": "議",
+    "reading": "ギ",
+    "meaning": "discussion, deliberation",
+    "example": "議会 (ぎかい) - assembly, congress"
+  },
+  {
+    "id": 26,
+    "kanji": "漢",
+    "reading": "カン",
+    "meaning": "Chinese (Han) / kanji",
+    "example": "漢字 (かんじ) - kanji"
+  },
+  {
+    "id": 27,
+    "kanji": "帰",
+    "reading": "かえ(る)/キ",
+    "meaning": "return",
+    "example": "帰る (かえる) - to return"
+  },
+  {
+    "id": 28,
+    "kanji": "教",
+    "reading": "おし(える)/キョウ",
+    "meaning": "teach",
+    "example": "教える (おしえる) - to teach"
+  },
+  {
+    "id": 29,
+    "kanji": "記",
+    "reading": "しる(す)/キ",
+    "meaning": "write down, record",
+    "example": "記録 (きろく) - record"
+  },
+  {
+    "id": 30,
+    "kanji": "近",
+    "reading": "ちか(い)/キン",
+    "meaning": "near",
+    "example": "近い (ちかい) - near"
+  },
+  {
+    "id": 31,
+    "kanji": "給",
+    "reading": "キュウ",
+    "meaning": "salary, supply",
+    "example": "給与 (きゅうよ) - salary"
+  },
+  {
+    "id": 32,
+    "kanji": "銀",
+    "reading": "ギン",
+    "meaning": "silver",
+    "example": "銀 (ぎん) - silver"
+  },
+  {
+    "id": 33,
+    "kanji": "区",
+    "reading": "ク",
+    "meaning": "ward, district",
+    "example": "区 (く) - district"
+  },
+  {
+    "id": 34,
+    "kanji": "係",
+    "reading": "かかり/ケイ",
+    "meaning": "person in charge",
+    "example": "係 (かかり) - person in charge"
+  },
+  {
+    "id": 35,
+    "kanji": "苦",
+    "reading": "くる(しい)/ク",
+    "meaning": "suffering, bitter",
+    "example": "苦しい (くるしい) - painful"
+  },
+  {
+    "id": 36,
+    "kanji": "計",
+    "reading": "はか(る)/ケイ",
+    "meaning": "measure, plan",
+    "example": "時計 (とけい) - clock, watch"
+  },
+  {
+    "id": 37,
+    "kanji": "具",
+    "reading": "グ",
+    "meaning": "tool, utensil",
+    "example": "道具 (どうぐ) - tool"
+  },
+  {
+    "id": 38,
+    "kanji": "形",
+    "reading": "かたち/ケイ",
+    "meaning": "shape, form",
+    "example": "形 (かたち) - shape"
+  },
+  {
+    "id": 39,
+    "kanji": "経",
+    "reading": "へ(る)/ケイ",
+    "meaning": "pass through, scripture",
+    "example": "経済 (けいざい) - economy"
+  },
+  {
+    "id": 40,
+    "kanji": "功",
+    "reading": "コウ",
+    "meaning": "achievement, merit",
+    "example": "成功 (せいこう) - success"
+  },
+  {
+    "id": 41,
+    "kanji": "験",
+    "reading": "ため(す)/ケン",
+    "meaning": "test, verification",
+    "example": "実験 (じっけん) - experiment"
+  },
+  {
+    "id": 42,
+    "kanji": "好",
+    "reading": "す(く)/コウ",
+    "meaning": "like, love",
+    "example": "好き (すき) - like"
+  },
+  {
+    "id": 43,
+    "kanji": "固",
+    "reading": "かた(い)/コ",
+    "meaning": "hard, solid",
+    "example": "固い (かたい) - hard"
+  },
+  {
+    "id": 44,
+    "kanji": "光",
+    "reading": "ひか(る)/コウ",
+    "meaning": "light, ray",
+    "example": "光 (ひかり) - light"
+  },
+  {
+    "id": 45,
+    "kanji": "考",
+    "reading": "かんが(える)/コウ",
+    "meaning": "think",
+    "example": "考える (かんがえる) - to think"
+  },
+  {
+    "id": 46,
+    "kanji": "告",
+    "reading": "つ(げる)/コク",
+    "meaning": "tell, inform",
+    "example": "告げる (つげる) - to tell"
+  },
+  {
+    "id": 47,
+    "kanji": "込",
+    "reading": "こ(む)",
+    "meaning": "to be crowded",
+    "example": "込む (こむ) - to be crowded"
+  },
+  {
+    "id": 48,
+    "kanji": "作",
+    "reading": "つく(る)/サク",
+    "meaning": "make, create",
+    "example": "作る (つくる) - to make"
+  },
+  {
+    "id": 49,
+    "kanji": "困",
+    "reading": "こま(る)/コン",
+    "meaning": "to be troubled",
+    "example": "困る (こまる) - to be troubled"
+  },
+  {
+    "id": 50,
+    "kanji": "算",
+    "reading": "そろ/サン",
+    "meaning": "calculate",
+    "example": "計算 (けいさん) - calculation"
+  },
+  {
+    "id": 51,
+    "kanji": "才",
+    "reading": "サイ",
+    "meaning": "talent, ability",
+    "example": "天才 (てんさい) - genius"
+  },
+  {
+    "id": 52,
+    "kanji": "止",
+    "reading": "と(まる)/シ",
+    "meaning": "stop",
+    "example": "止まる (とまる) - to stop"
+  },
+  {
+    "id": 53,
+    "kanji": "市",
+    "reading": "いち/シ",
+    "meaning": "city, market",
+    "example": "市場 (いちば) - market"
+  },
+  {
+    "id": 54,
+    "kanji": "始",
+    "reading": "はじ(める)/シ",
+    "meaning": "begin",
+    "example": "始める (はじめる) - to begin"
+  },
+  {
+    "id": 55,
+    "kanji": "仕",
+    "reading": "つか(える)/シ",
+    "meaning": "to serve",
+    "example": "仕事 (しごと) - work"
+  },
+  {
+    "id": 56,
+    "kanji": "指",
+    "reading": "ゆび/シ",
+    "meaning": "finger",
+    "example": "指 (ゆび) - finger"
+  },
+  {
+    "id": 57,
+    "kanji": "使",
+    "reading": "つか(う)/シ",
+    "meaning": "use",
+    "example": "使う (つかう) - to use"
+  },
+  {
+    "id": 58,
+    "kanji": "死",
+    "reading": "し/シ",
+    "meaning": "death",
+    "example": "死ぬ (しぬ) - to die"
+  },
+  {
+    "id": 59,
+    "kanji": "姉",
+    "reading": "あね/シ",
+    "meaning": "older sister",
+    "example": "姉 (あね) - older sister"
+  },
+  {
+    "id": 60,
+    "kanji": "室",
+    "reading": "むろ/シツ",
+    "meaning": "room",
+    "example": "教室 (きょうしつ) - classroom"
+  },
+  {
+    "id": 61,
+    "kanji": "持",
+    "reading": "も(つ)/ジ",
+    "meaning": "hold",
+    "example": "持つ (もつ) - to hold"
+  },
+  {
+    "id": 62,
+    "kanji": "者",
+    "reading": "もの/シャ",
+    "meaning": "person",
+    "example": "患者 (かんじゃ) - patient"
+  },
+  {
+    "id": 63,
+    "kanji": "守",
+    "reading": "まも(る)/シュ",
+    "meaning": "protect",
+    "example": "守る (まもる) - to protect"
+  },
+  {
+    "id": 64,
+    "kanji": "借",
+    "reading": "か(りる)/シャク",
+    "meaning": "borrow",
+    "example": "借りる (かりる) - to borrow"
+  },
+  {
+    "id": 65,
+    "kanji": "取",
+    "reading": "と(る)/シュ",
+    "meaning": "take",
+    "example": "取る (とる) - to take"
+  },
+  {
+    "id": 66,
+    "kanji": "主",
+    "reading": "おも/シュ",
+    "meaning": "main, master",
+    "example": "主人 (しゅじん) - master, husband"
+  },
+  {
+    "id": 67,
+    "kanji": "酒",
+    "reading": "さけ/シュ",
+    "meaning": "alcohol, sake",
+    "example": "酒 (さけ) - alcohol, sake"
+  },
+  {
+    "id": 68,
+    "kanji": "受",
+    "reading": "う(ける)/ジュ",
+    "meaning": "receive",
+    "example": "受ける (うける) - to receive"
+  },
+  {
+    "id": 69,
+    "kanji": "集",
+    "reading": "あつ(まる)/シュウ",
+    "meaning": "gather",
+    "example": "集まる (あつまる) - to gather"
+  },
+  {
+    "id": 70,
+    "kanji": "春",
+    "reading": "はる/シュン",
+    "meaning": "spring",
+    "example": "春 (はる) - spring"
+  },
+  {
+    "id": 71,
+    "kanji": "習",
+    "reading": "なら(う)/シュウ",
+    "meaning": "learn",
+    "example": "習う (ならう) - to learn"
+  },
+  {
+    "id": 72,
+    "kanji": "勝",
+    "reading": "か(つ)/ショウ",
+    "meaning": "win",
+    "example": "勝つ (かつ) - to win"
+  },
+  {
+    "id": 73,
+    "kanji": "心",
+    "reading": "こころ/シン",
+    "meaning": "heart, mind",
+    "example": "心 (こころ) - heart"
+  },
+  {
+    "id": 74,
+    "kanji": "植",
+    "reading": "う(える)/ショク",
+    "meaning": "plant",
+    "example": "植える (うえる) - to plant"
+  },
+  {
+    "id": 75,
+    "kanji": "親",
+    "reading": "おや/シン",
+    "meaning": "parent, intimacy",
+    "example": "親 (おや) - parent"
+  },
+  {
+    "id": 76,
+    "kanji": "図",
+    "reading": "ず/ズ",
+    "meaning": "map, diagram",
+    "example": "地図 (ちず) - map"
+  },
+  {
+    "id": 77,
+    "kanji": "正",
+    "reading": "ただ(しい)/セイ",
+    "meaning": "correct, justice",
+    "example": "正しい (ただしい) - correct"
+  },
+  {
+    "id": 78,
+    "kanji": "数",
+    "reading": "かず/スウ",
+    "meaning": "number",
+    "example": "数学 (すうがく) - mathematics"
+  },
+  {
+    "id": 79,
+    "kanji": "世",
+    "reading": "よ/セイ",
+    "meaning": "world, generation",
+    "example": "世界 (せかい) - world"
+  },
+  {
+    "id": 80,
+    "kanji": "声",
+    "reading": "こえ/セイ",
+    "meaning": "voice",
+    "example": "声 (こえ) - voice"
+  },
+  {
+    "id": 81,
+    "kanji": "青",
+    "reading": "あお/セイ",
+    "meaning": "blue, green",
+    "example": "青 (あお) - blue/green"
+  },
+  {
+    "id": 82,
+    "kanji": "切",
+    "reading": "き(る)/セツ",
+    "meaning": "cut",
+    "example": "切る (きる) - to cut"
+  },
+  {
+    "id": 83,
+    "kanji": "夕",
+    "reading": "ゆう/セキ",
+    "meaning": "evening",
+    "example": "夕方 (ゆうがた) - evening"
+  },
+  {
+    "id": 84,
+    "kanji": "雪",
+    "reading": "ゆき/セツ",
+    "meaning": "snow",
+    "example": "雪 (ゆき) - snow"
+  },
+  {
+    "id": 85,
+    "kanji": "石",
+    "reading": "いし/セキ",
+    "meaning": "stone",
+    "example": "石 (いし) - stone"
+  },
+  {
+    "id": 86,
+    "kanji": "船",
+    "reading": "ふね/セン",
+    "meaning": "ship",
+    "example": "船 (ふね) - ship"
+  },
+  {
+    "id": 87,
+    "kanji": "線",
+    "reading": "せん/セン",
+    "meaning": "line, track",
+    "example": "線 (せん) - line"
+  },
+  {
+    "id": 88,
+    "kanji": "全",
+    "reading": "ぜん/ゼン",
+    "meaning": "whole, complete",
+    "example": "全部 (ぜんぶ) - all"
+  },
+  {
+    "id": 89,
+    "kanji": "洗",
+    "reading": "あら(う)/セン",
+    "meaning": "wash",
+    "example": "洗う (あらう) - to wash"
+  },
+  {
+    "id": 90,
+    "kanji": "草",
+    "reading": "くさ/ソウ",
+    "meaning": "grass",
+    "example": "草 (くさ) - grass"
+  },
+  {
+    "id": 91,
+    "kanji": "続",
+    "reading": "つづ(く)/ゾク",
+    "meaning": "continue",
+    "example": "続く (つづく) - to continue"
+  },
+  {
+    "id": 92,
+    "kanji": "村",
+    "reading": "むら/ソン",
+    "meaning": "village",
+    "example": "村 (むら) - village"
+  },
+  {
+    "id": 93,
+    "kanji": "体",
+    "reading": "からだ/タイ",
+    "meaning": "body",
+    "example": "体 (からだ) - body"
+  },
+  {
+    "id": 94,
+    "kanji": "台",
+    "reading": "だい/ダイ",
+    "meaning": "stand, platform",
+    "example": "台 (だい) - stand"
+  },
+  {
+    "id": 95,
+    "kanji": "茶",
+    "reading": "ちゃ/チャ",
+    "meaning": "tea",
+    "example": "お茶 (おちゃ) - tea"
+  },
+  {
+    "id": 96,
+    "kanji": "題",
+    "reading": "だい/ダイ",
+    "meaning": "topic, title",
+    "example": "問題 (もんだい) - problem"
+  },
+  {
+    "id": 97,
+    "kanji": "昼",
+    "reading": "ひる/チュウ",
+    "meaning": "noon, daytime",
+    "example": "昼 (ひる) - daytime"
+  },
+  {
+    "id": 98,
+    "kanji": "知",
+    "reading": "し(る)/チ",
+    "meaning": "know",
+    "example": "知る (しる) - to know"
+  },
+  {
+    "id": 99,
+    "kanji": "通",
+    "reading": "とお(る)/ツウ",
+    "meaning": "pass through",
+    "example": "通る (とおる) - to pass"
+  },
+  {
+    "id": 100,
+    "kanji": "朝",
+    "reading": "あさ/チョウ",
+    "meaning": "morning",
+    "example": "朝 (あさ) - morning"
+  },
+  {
+    "id": 101,
+    "kanji": "弟",
+    "reading": "おとうと/テイ",
+    "meaning": "younger brother",
+    "example": "弟 (おとうと) - younger brother"
+  },
+  {
+    "id": 102,
+    "kanji": "直",
+    "reading": "なお(す)/チョク",
+    "meaning": "straight, fix",
+    "example": "直す (なおす) - to fix"
+  },
+  {
+    "id": 103,
+    "kanji": "鳥",
+    "reading": "とり/チョウ",
+    "meaning": "bird",
+    "example": "鳥 (とり) - bird"
+  },
+  {
+    "id": 104,
+    "kanji": "点",
+    "reading": "てん/テン",
+    "meaning": "point, dot",
+    "example": "点 (てん) - point"
+  },
+  {
+    "id": 105,
+    "kanji": "動",
+    "reading": "うご(く)/ドウ",
+    "meaning": "move",
+    "example": "動く (うごく) - to move"
+  },
+  {
+    "id": 106,
+    "kanji": "度",
+    "reading": "たび/ド",
+    "meaning": "degree, time",
+    "example": "度 (たび) - time, degree"
+  },
+  {
+    "id": 107,
+    "kanji": "同",
+    "reading": "おな(じ)/ドウ",
+    "meaning": "same",
+    "example": "同じ (おなじ) - same"
+  },
+  {
+    "id": 108,
+    "kanji": "頭",
+    "reading": "あたま/トウ",
+    "meaning": "head",
+    "example": "頭 (あたま) - head"
+  },
+  {
+    "id": 109,
+    "kanji": "肉",
+    "reading": "にく/ニク",
+    "meaning": "meat",
+    "example": "肉 (にく) - meat"
+  },
+  {
+    "id": 110,
+    "kanji": "燃",
+    "reading": "も(える)/ネン",
+    "meaning": "burn",
+    "example": "燃える (もえる) - to burn"
+  },
+  {
+    "id": 111,
+    "kanji": "念",
+    "reading": "ねん/ネン",
+    "meaning": "thought, desire",
+    "example": "念 (ねん) - thought"
+  },
+  {
+    "id": 112,
+    "kanji": "能",
+    "reading": "のう/ノウ",
+    "meaning": "ability, talent",
+    "example": "能力 (のうりょく) - ability"
+  },
+  {
+    "id": 113,
+    "kanji": "試",
+    "reading": "こころ(みる)/シ",
+    "meaning": "test, try",
+    "example": "試験 (しけん) - exam, test"
+  },
+  {
+    "id": 114,
+    "kanji": "所",
+    "reading": "ところ/ショ",
+    "meaning": "place",
+    "example": "場所 (ばしょ) - place"
+  },
+  {
+    "id": 115,
+    "kanji": "場",
+    "reading": "ば/ジョウ",
+    "meaning": "place, field",
+    "example": "場所 (ばしょ) - place"
+  },
+  {
+    "id": 116,
+    "kanji": "色",
+    "reading": "いろ/ショク",
+    "meaning": "color",
+    "example": "色 (いろ) - color"
+  }
+]
